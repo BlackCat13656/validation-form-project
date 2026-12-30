@@ -29,6 +29,10 @@ form div {
   gap: 8px;
 }
 
+label {
+  font-weight: bold;
+}
+
 input {
   width: 100%;
   padding: 4px 8px;
@@ -37,6 +41,6 @@ input {
   font-size: 14px;
 }
 
-label {
-  font-weight: bold;
+small {
+  color: red;
 }
